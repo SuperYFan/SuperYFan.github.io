@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a third-year Ph.D. student at the School of Information and Network Security, [People's Public Security University of China](https://www.ppsuc.edu.cn/index.htm), supervised by Prof. Fanliang Bu.
+I am a Ph.D. candidate (enrolled in 2024) at the School of Information and Network Security, [People's Public Security University of China](https://www.ppsuc.edu.cn/index.htm), supervised by Prof. Fanliang Bu.
 My research interests lie in natural language processing, toxic speech detection, and telecommunications fraud detection.
 I am particularly interested in applying large language models and LLM-based agents to cyberbullying detection and anti-fraud, as part of broader efforts toward social governance.
 
